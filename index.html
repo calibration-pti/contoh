@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Sampel Mikrobiologi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Laboratorium Mikrobiologi</h1>
+    <p>Sistem Pendaftaran Sampel Pengujian</p>
+
+    <!-- LOGIN -->
+    <section id="loginPage">
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <label>Username</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="Masukkan username"
+          required
+        >
+
+        <label>Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Masukkan password"
+          required
+        >
+
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <!-- PENDAFTARAN SAMPEL -->
+    <section id="samplePage" style="display:none;">
+
+      <h2>Form Pendaftaran Sampel</h2>
+
+      <form id="sampleForm">
+
+        <label>Nama Item</label>
+        <input
+          type="text"
+          id="namaItem"
+          placeholder="Masukkan nama item"
+          required
+        >
+
+        <label>Batch</label>
+        <input
+          type="text"
+          id="batch"
+          placeholder="Masukkan nomor batch"
+          required
+        >
+
+        <label>PIC</label>
+        <input
+          type="text"
+          id="pic"
+          placeholder="Masukkan nama PIC"
+          required
+        >
+
+        <button type="submit">
+          Daftarkan Sampel
+        </button>
+
+      </form>
+
+      <div id="result"></div>
+
+      <button type="button" onclick="logout()">
+        Logout
+      </button>
+
+    </section>
+
+    <p id="message"></p>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
